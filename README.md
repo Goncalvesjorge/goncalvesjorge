@@ -34,8 +34,8 @@ Software Engineer in training, focused on building efficient solutions, Artifici
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Goncalvesjorge&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Goncalvesjorge&layout=compact&theme=dark"/>
+  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=Goncalvesjorge&theme=tokyonight" alt="Sequência de Contribuições" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Goncalvesjorge&layout=compact&theme=tokyonight&hide_progress=true" alt="Linguagens Principais" />
 </div>
 
 ---
