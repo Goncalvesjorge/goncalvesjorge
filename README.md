@@ -68,5 +68,5 @@
 ---
 
 <div align="center">
-  <sub>Designed by Jorge Gonçalves</sub>
+  <sub>Designed by Jorge Gonçalvess</sub>
 </div>
