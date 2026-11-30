@@ -119,7 +119,7 @@
 >     <a href="mailto:jeduardo6677@gmail.com"><code>jeduardo6677@gmail.com</code></a>
 >   </p>
 >   <br />
->   <sub>Designed by <strong>Jorge Gonçalvess</strong></sub>
+>   <sub>Designed by <strong>Jorge Gonçalves</strong></sub>
 >   <br /><br />
 >   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:1E1B4B,100:0F172A&height=24&section=footer" width="100%" alt="Minimalist footer bar" />
 > </div>
